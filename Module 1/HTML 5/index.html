@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Event Portal</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+      body{
+        background-color: lightgray;
+      }
+    </style>
+</head>
+<body>
+
+    <h1 id="mainHeader">
+      Welcome to Community Event Portal
+    </h1>
+    <p>This is my HTML5 exercise.</p>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#events">Events</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <section id="home" class="eventCard">
+        <h2>Home</h2>
+        <p>Welcome to home section.</p>
+    </section>
+
+    <section id="events" class="eventCard">
+        <h2>Events</h2>
+        <p>Community events will be shown here.</p>
+    </section>
+
+    <section id="contact" class="eventCard">
+        <h2>Contact</h2>
+        <p>Email: community@gmail.com</p>
+    </section>
+    <hr>
+
+<!-- Welcome Banner -->
+<div id="welcomeBanner"
+     style="background-color: blue;
+            color: white;
+            padding: 15px;">
+
+    Welcome back User!
+</div>
+
+<p>
+    Special Offer:
+    <span style="color:red; font-weight:bold;">
+        50% OFF on event tickets
+    </span>
+</p>
+<hr>
+
+<h2>Community Event Gallery</h2>
+
+<table border="1" cellpadding="10">
+
+    <tr>
+        <td>
+            <img src="https://via.placeholder.com/150"
+                 alt="Music Event"
+                 title="Music Event">
+
+            <p>Music Festival</p>
+        </td>
+
+        <td>
+            <img src="https://via.placeholder.com/150"
+                 alt="Food Event"
+                 title="Food Event">
+
+            <p>Food Carnival</p>
+        </td>
+
+        <td>
+            <img src="https://via.placeholder.com/150"
+                 alt="Sports Event"
+                 title="Sports Event">
+
+            <p>Sports Meet</p>
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            <img src="https://via.placeholder.com/150"
+                 alt="Dance Event"
+                 title="Dance Event">
+
+            <p>Dance Show</p>
+        </td>
+
+        <td>
+            <img src="https://via.placeholder.com/150"
+                 alt="Art Event"
+                 title="Art Event">
+
+            <p>Art Exhibition</p>
+        </td>
+
+        <td>
+            <img src="https://via.placeholder.com/150"
+                 alt="Community Event"
+                 title="Community Event">
+
+            <p>Community Meetup</p>
+        </td>
+    </tr>
+
+</table>
+<h2>Event Schedule</h2>
+
+<table>
+    <tr>
+        <th>Event</th>
+        <th>Date</th>
+        <th>Location</th>
+    </tr>
+
+    <tr>
+        <td>Music Fest</td>
+        <td>10 June</td>
+        <td>Bhopal</td>
+    </tr>
+
+    <tr>
+        <td>Food Carnival</td>
+        <td>15 June</td>
+        <td>Indore</td>
+    </tr>
+
+    <tr>
+        <td>Sports Meet</td>
+        <td>20 June</td>
+        <td>Delhi</td>
+    </tr>
+</table>
+<h2>Community News</h2>
+
+<div class="newsArticle">
+    The community festival will begin next week with music, food, sports, and cultural programs.
+    Many local artists and volunteers are participating in the celebration.
+    Visitors can enjoy food stalls, games, and entertainment activities throughout the event.
+    Families and students are encouraged to participate and support local talent.
+    Special discounts will be available for early registrations and group bookings.
+</div>
+<hr>
+
+<h2>Event Registration Form</h2>
+
+<form id="registerationForm">
+
+    <label>Name:</label><br>
+    <input type="text"
+           placeholder="Enter your name"
+           required
+           autofocus>
+    <br><br>
+
+    <label>Email:</label><br>
+    <input type="email"
+           placeholder="Enter your email"
+           required>
+    <br><br>
+
+    <label>Date:</label><br>
+    <input type="date" required>
+    <br><br>
+
+    <label>Event Type:</label><br>
+
+    <select>
+        <option>Music</option>
+        <option>Sports</option>
+        <option>Art</option>
+    </select>
+
+    <br><br>
+
+    <label>Message:</label><br>
+
+    <textarea placeholder="Enter message"></textarea>
+
+    <br><br>
+
+    <button id="registerBtn" type="submit">
+        Register
+    </button>
+
+</form>
+<hr>
+
+<h2>Event Feedback</h2>
+
+<label>Phone Number:</label><br>
+<input type="text"
+       onblur="alert('Phone number validated')">
+
+<br><br>
+
+<label>Select Event:</label><br>
+
+<select onchange="showFee(this.value)">
+    <option value="">Choose</option>
+    <option value="100">Music - ₹100</option>
+    <option value="200">Sports - ₹200</option>
+</select>
+
+<p id="fee"></p>
+
+<button onclick="alert('Registration Submitted')">
+    Submit
+</button>
+
+<br><br>
+
+<img src="https://via.placeholder.com/150"
+     ondblclick="this.style.width='300px'">
+
+<br><br>
+
+<textarea onkeyup="countChars(this)"
+          id="feedback"></textarea>
+
+<p id="charCount"></p>
+
+<script>
+    function showFee(value){
+        document.getElementById("fee").innerHTML =
+            "Event Fee: ₹" + value;
+    }
+
+    function countChars(textarea){
+        let count = textarea.value.length;
+
+        document.getElementById("charCount").innerHTML =
+            "Characters: " + count;
+    }
+</script>
+<hr>
+
+<h2>Save Event Preference</h2>
+
+<select id="eventPreference">
+    <option value="Music">Music</option>
+    <option value="Sports">Sports</option>
+    <option value="Art">Art</option>
+</select>
+
+<button onclick="savePreference()">
+    Save Preference
+</button>
+
+<button onclick="clearPreferences()">
+    Clear Preferences
+</button>
+
+<script>
+
+    function savePreference(){
+
+        let value =
+            document.getElementById("eventPreference").value;
+
+        localStorage.setItem("preferredEvent", value);
+
+        alert("Preference Saved");
+    }
+
+    function clearPreferences(){
+
+        localStorage.clear();
+        sessionStorage.clear();
+
+        alert("Preferences Cleared");
+    }
+
+    window.onload = function(){
+
+        let saved =
+            localStorage.getItem("preferredEvent");
+
+        if(saved){
+
+            document.getElementById("eventPreference").value =
+                saved;
+        }
+    }
+
+</script>
+<hr>
+
+<h2>Find Nearby Events</h2>
+
+<button onclick="getLocation()">
+    Find Nearby Events
+</button>
+
+<p id="location"></p>
+<div id="eventContainer"></div>
+
+<script>
+
+function getLocation(){
+
+    if(navigator.geolocation){
+
+        navigator.geolocation.getCurrentPosition(
+            showPosition,
+            showError,
+            {
+                enableHighAccuracy: true,
+                timeout: 5000
+            }
+        );
+
+    }else{
+
+        alert("Geolocation not supported");
+    }
+}
+
+function showPosition(position){
+
+    document.getElementById("location").innerHTML =
+        "Latitude: " + position.coords.latitude +
+        "<br>Longitude: " + position.coords.longitude;
+}
+
+function showError(error){
+
+    alert("Location permission denied or timeout");
+}
+
+</script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

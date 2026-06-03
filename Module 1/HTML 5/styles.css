@@ -1,0 +1,377 @@
+/* =========================
+   BODY STYLING
+========================= */
+
+body{
+    background-color: #f0f8ff;
+
+    background-image: url("https://images.unsplash.com/photo-1497366754035-f200968a6e72");
+
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+
+/* =========================
+   UNIVERSAL SELECTOR
+========================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   MAIN HEADER
+========================= */
+
+#mainHeader{
+    background: linear-gradient(to right, darkblue, skyblue);
+    color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   ELEMENT SELECTOR
+========================= */
+
+h2{
+    color: purple;
+    margin-top: 20px;
+}
+
+
+/* =========================
+   PARAGRAPH + H3 GROUPING
+========================= */
+
+h3,
+p{
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+
+/* =========================
+   EVENT CARD CLASS
+========================= */
+
+.eventCard{
+    background-color: rgba(255,255,255,0.8);
+
+    padding: 15px;
+    margin: 10px 0;
+
+    border-radius: 10px;
+}
+
+
+/* =========================
+   WELCOME BANNER
+========================= */
+
+#welcomeBanner{
+    background-color: blue;
+    color: white;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+
+/* =========================
+   SPECIAL OFFER TEXT
+========================= */
+
+.offerText{
+    color: red;
+    font-weight: bold;
+}
+
+
+/* =========================
+   IMAGE GALLERY
+========================= */
+
+table{
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+td{
+    border: 1px solid gray;
+    padding: 10px;
+    text-align: center;
+    background-color: rgba(255,255,255,0.8);
+}
+
+img{
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+
+/* =========================
+   FORM STYLING
+========================= */
+
+form{
+    margin-top: 20px;
+}
+
+input,
+textarea,
+select{
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    width: 250px;
+}
+
+
+/* =========================
+   BUTTON STYLING
+========================= */
+
+button{
+    background-color: green;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   SAVE PREFERENCE SECTION
+========================= */
+
+#preferenceSection{
+    margin-top: 20px;
+    padding: 15px;
+
+    background-color: rgba(255,255,255,0.8);
+
+    border-radius: 10px;
+}
+
+
+/* =========================
+   TYPOGRAPHY
+========================= */
+
+h1{
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+p{
+    font-size: 16px;
+}
+/* =========================
+   COLOR & BACKGROUND STYLING
+========================= */
+
+body{
+    background-color: #f0f8ff;
+    color: #222222;
+}
+
+/* Gradient for headers */
+
+h2{
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+
+/* =========================
+   TYPOGRAPHY
+========================= */
+
+h1{
+    font-family: Georgia, serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+p{
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+nav a{
+    text-decoration: none;
+    font-weight: bold;
+}
+body{
+    background-color: #dbeafe;
+}
+
+h1{
+    background-color: darkblue;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.eventCard{
+    background-color: rgba(255,255,255,0.9);
+    border: 2px solid blue;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+nav a{
+    color: darkred;
+    font-size: 18px;
+    margin-right: 15px;
+}
+
+table{
+    background-color: white;
+}
+/* =========================
+   LINK STYLING
+========================= */
+
+nav a:link{
+    color: blue;
+}
+
+nav a:hover{
+    color: red;
+}
+
+nav a:active{
+    color: green;
+}
+
+nav a:visited{
+    color: purple;
+}
+
+
+/* =========================
+   LIST STYLING
+========================= */
+
+nav ul{
+    list-style-type: none;
+    list-style-position: inside;
+}
+
+nav li{
+    padding: 10px;
+    margin: 5px;
+    display: inline;
+}
+
+
+/* =========================
+   TABLE STYLING
+========================= */
+
+table{
+    border-collapse: collapse;
+    width: 70%;
+    margin-top: 20px;
+}
+
+th,
+td{
+    border: 2px solid black;
+    padding: 15px;
+    background-color: rgba(255,255,255,0.8);
+    text-align: center;
+}
+table{
+    border-collapse: collapse;
+    width: 80%;
+    margin-top: 20px;
+}
+
+th, td{
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th{
+    background-color: darkblue;
+    color: white;
+}
+
+tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+/* Box Model & Layout Control */
+
+.eventCard{
+    border: 2px solid gray;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+    outline: 3px solid blue;
+}
+/* Multiple Columns */
+
+.newsArticle{
+    column-count: 2;
+    column-gap: 30px;
+    column-rule: 1px solid gray;
+
+    margin-top: 20px;
+    text-align: justify;
+}
+/* Responsive Web Design */
+
+img{
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+}
+
+table{
+    width: 100%;
+}
+
+@media screen and (max-width: 768px){
+
+    body{
+        font-size: 14px;
+    }
+
+    nav a{
+        display: block;
+        margin: 10px 0;
+    }
+
+    img{
+        max-width: 100px;
+    }
+
+    h1{
+        font-size: 28px;
+    }
+
+    h2{
+        font-size: 22px;
+    }
+}

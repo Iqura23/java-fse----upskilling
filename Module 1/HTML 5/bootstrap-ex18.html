@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <title>Bootstrap Exercise 18</title>
+</head>
+<body>
+
+<div class="container mt-4">
+
+    <h2 class="text-primary">
+        Exercise 18.1 - Modal Popup
+    </h2>
+
+    <button class="btn btn-primary"
+            data-bs-toggle="modal"
+            data-bs-target="#myModal">
+        Open Modal
+    </button>
+
+    <div class="modal fade" id="myModal">
+
+        <div class="modal-dialog">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        Bootstrap Modal
+                    </h5>
+
+                    <button class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body">
+                    Hello Iqura! This is a Bootstrap Modal.
+                </div>
+
+                <div class="modal-footer">
+                    <button class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+                        Close
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <hr class="my-5">
+
+    <h2 class="text-primary">
+        Exercise 18.2 - Accordion
+    </h2>
+
+    <div class="accordion" id="accordionExample">
+
+        <div class="accordion-item">
+
+            <h2 class="accordion-header">
+
+                <button class="accordion-button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#item1">
+
+                    Section 1
+
+                </button>
+
+            </h2>
+
+            <div id="item1"
+                 class="accordion-collapse collapse show">
+
+                <div class="accordion-body">
+                    Content of Section 1
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="accordion-item">
+
+            <h2 class="accordion-header">
+
+                <button class="accordion-button collapsed"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#item2">
+
+                    Section 2
+
+                </button>
+
+            </h2>
+
+            <div id="item2"
+                 class="accordion-collapse collapse">
+
+                <div class="accordion-body">
+                    Content of Section 2
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
